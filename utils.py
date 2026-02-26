@@ -19,22 +19,17 @@ def is_prime(n):
 def gcd(a, b):
     while b != 0:
         a, b = b, a % b
-    return a
+    return abs(a)
 
 
 def fib(n):
-    a,b=0,1
+    a, b = 0, 1
     for i in range(n):
-        a,b=b,a+b
+        a, b = b, a + b
     return a
 
 
 def pow_five(n):
-    while n%5==0:
-        n//=5
-    return n==1
-    
-def gcd(a, b):
-    while b != 0:
-        a, b = b, a % b
-    return abs(a)
+    while n % 5 == 0:
+        n //= 5
+    return n == 1
